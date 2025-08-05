@@ -1,0 +1,16 @@
+# This is a linear searching.... (its a bruit force approach) finding the key from the array or from the list....
+l = []
+# Taking the input from the user....
+lmt = int(input("Enter the limit of the list: "))
+for i in range(lmt):
+    val = int(input("Enter value: "))
+    l.append(val) # Appending the value provide by the user....
+
+
+# Creating the logic of linear search....
+count = 0 # This is the counter variable.....
+key = int(input("Enter the key you want to find from the list: "))
+for i in l:
+    if key == i:
+        count += 1
+        print(f"Element found in the list {count} times")
